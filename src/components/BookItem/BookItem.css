@@ -1,0 +1,94 @@
+.card-book {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.card-book:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-image {
+    position: relative;
+    aspect-ratio: 2/3;
+    background: #f3f4f6;
+}
+
+.book-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.book-cover.placeholder {
+    object-fit: contain;
+    padding: 2rem;
+    opacity: 0.7;
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.card-book:hover .card-overlay {
+    opacity: 1;
+}
+
+.card-details-button {
+    padding: 0.75rem 1.5rem;
+    background: white;
+    color: #4f46e5;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.card-details-button:hover {
+    background: #4f46e5;
+    color: white;
+    transform: scale(1.05);
+}
+
+.card-content {
+    display: inline-block;
+    padding: 0.8125rem;
+}
+
+.card-content-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    overflow: hidden;
+}
+
+.card-content-author {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+.book-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.book-cover.placeholder {
+    object-fit: contain;
+    padding: 2rem;
+    opacity: 0.7;
+}
